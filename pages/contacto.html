@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../img/Logosuperior.png" type="image/png">
+  <title>Contáctanos - Jeans&Jeans</title>
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- Eligo en este caso darle estilos desde html usando style -->
+
+</head>
+
+
+<!-- Ahora entramos a body  -->
+
+<body>
+  <header class="header">
+    <div class="menu container">
+      <a href="../index.html" class="logo">Jeans&Jeans</a>
+      <input type="checkbox" id="menu">
+      <label for="menu">
+        <img src="../img/menu.png" class="menu-icono" alt="">
+      </label>
+
+      <!-- -----NAV----- -->
+      <nav class="navbar">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="#">Contacto</a></li>
+          <li>
+            <a href="../pages/carrito.html" class="carrito-icono">
+              🛒 <span id="contador-carrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <a href="../pages/carrito.html" class="cart-icon">
+      </a>
+
+    </div>
+
+  </header>
+
+  <script src="../js/carrito.js"></script>
+
+  <!--CONTACTO FORMULARIO  -->
+  <section class="contacto-container">
+    <div class="contact-card">
+      <h1>Contáctanos</h1>
+      <form action="https://formsubmit.co/fatturinicarlos@gmail.com" method="POST">
+
+
+        <input type="hidden" name="_next" value="https://tu-sitio.com/gracias.html">
+        
+        <input type="hidden" name="_subject" value="Nuevo mensaje de contacto desde la tienda de ropa">
+        <input type="hidden" name="_captcha" value="false">
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+
+        <label for="asunto">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" placeholder="Ingresa tu Appellido" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Ingresa tu email" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" placeholder="Cómo podemos ayudarte..." required></textarea>
+
+        <button type="submit">Enviar Mensaje</button>
+
+        <div class="btn-home">
+          <a href="../index.html">Home</a>
+        </div>
+
+        <!-- Contenedor para mensajes de feedback OPCIONAL -->
+        <div id="message" class="message"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- -----FOOTER----- pie de página.-->  
+   
+  
+  <footer class="footer">
+
+    <div class="footer-content container">
+
+      <div class="link">
+        <h3>Hombre</h3>
+        <ul>
+          <li><a href="#"></a>Invierno</li>
+          <li><a href="#"></a>Otoño</li>
+          <li><a href="#"></a>Primavera</li>
+          <li><a href="#"></a>Verano</li>
+        </ul>
+      </div>
+
+      <div class="link">
+        <h3>Mujer</h3>
+        <ul>
+          <li><a href="#"></a>Invierno</li>
+          <li><a href="#"></a>Otoño</li>
+          <li><a href="#"></a>Primavera</li>
+          <li><a href="#"></a>Verano</li>
+        </ul>
+      </div>
+
+      <div class="link">
+        <h3>Niños</h3>
+        <ul>
+          <li><a href="#"></a>Invierno</li>
+          <li><a href="#"></a>Otoño</li>
+          <li><a href="#"></a>Primavera</li>
+          <li><a href="#"></a>Verano</li>
+        </ul>
+      </div>
+
+      <div class="link">
+
+        <h3>Encontranos en nuestras:</h3>
+
+        <div class="row">
+          <div class="columna columna-25">
+            <h3>Redes Sociales</h3>
+            <ul class="redes">
+              <li><a href="https://www.facebook.com/">
+                  <i class="fa-brands fa-square-facebook"></i>
+                </a>
+              </li>
+
+              <li><a href="https://x.com/?lang=es">
+                  <i class="fa-brands fa-square-x-twitter"></i>
+                </a>
+              </li>
+
+              <li><a href="#">
+                  <i class="fa-brands fa-square-instagram"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+        <div class="descarga">
+          <img src="../img/store1.png" alt="">
+          <img src="../img/store2.png" alt="">
+        </div>
+      </div>
+
+    </div>
+
+
+    <div class="barra-footer">
+      &copy; Todos los Derechos Reservados - 2025 - Jeans&Jeans
+    </div>
+
+  </footer>
+
+
+
+  <script defer>
+
+    const form = document.querySelector('form');
+    const messageDiv = document.getElementById('message');
+
+    form.addEventListener('submit', function () {
+      messageDiv.className = 'message success';
+      messageDiv.textContent = '¡Mensaje enviado! Te contactaremos pronto.';
+      messageDiv.style.display = 'block';
+    });
+  </script>
+</body>
+
+</html>
