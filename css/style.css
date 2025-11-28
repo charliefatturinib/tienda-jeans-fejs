@@ -31,7 +31,7 @@ body
 }
 
 
-/* Navbar */
+/* NAVBAR */
 .menu {
     position: absolute;
     top: 0;
@@ -85,7 +85,6 @@ body
 /*------ CARRITO PAGINA ------*/
 
 
-
 h1 {
   text-align: center;
   margin-bottom: 20px;
@@ -95,10 +94,10 @@ h1 {
 #contenedor-carrito {
   display: flex;
   flex-wrap: wrap;
-  gap: 25px;              /* Espacio entre tarjetas */
+  gap: 25px;              
   justify-content: flex-start;
   padding: 25px;
-  background: #f5f6fa;    /* Fondo suave */
+  background: #f5f6fa;  
   border-radius: 12px;
 }
 
@@ -106,9 +105,9 @@ h1 {
 .item-carrito {
   width: 240px;
   background: rgb(96, 176, 216);
-  border-radius: 16px;           /* Bordes redondeados */
+  border-radius: 16px;       
   padding: 18px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.12);  /* Sombra elegante */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.12);  
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -116,7 +115,7 @@ h1 {
   transition: transform .2s ease, box-shadow .2s ease;
 }
 
-/* Hover suave */
+/* Hover*/
 .item-carrito:hover {
   transform: translateY(-4px);
   box-shadow: 0 6px 18px rgba(0,0,0,0.18);
@@ -126,7 +125,7 @@ h1 {
 .item-carrito img {
   width: 100%;
   height: auto;
-  border-radius: 14px;         /* Radio elegante */
+  border-radius: 14px;         
   margin-bottom: 12px;
   object-fit: cover;
 }
@@ -149,10 +148,10 @@ h1 {
 /* BOTONES */
 .btn-carrito {
   padding: 10px 16px;
-  background: #2d6cdf;       /* Azul moderno */
+  background: #2d6cdf;       
   color: white;
   border: none;
-  border-radius: 10px;       /* Bordes suaves */
+  border-radius: 10px;      
   cursor: pointer;
   font-size: 0.9rem;
   margin-top: 12px;
@@ -164,7 +163,7 @@ h1 {
   transform: scale(1.03);
 }
 
-/* BOTÓN ELIMINAR (ROJO SUAVE) */
+/* BOTÓN ELIMINAR  */
 .btn-eliminar {
   background: #e74c3c;
 }
@@ -173,7 +172,7 @@ h1 {
   background: #c0392b;
 }
 
-/* ACCIONES (vaciar carrito, etc.) */
+/* ACCIONES */
 #acciones-carrito {
   margin-top: 20px;
   display: flex;
@@ -182,7 +181,7 @@ h1 {
 }
 
 #acciones-carrito button {
-  background: #6c5ce7;       /* Lila moderno */
+  background: #6c5ce7;      
 }
 
 #acciones-carrito button:hover {
@@ -231,7 +230,7 @@ p {
 }
 
 
-/*------ BUTTONS------*/
+/*------ BOTONES------*/
 
 
 .btn-eliminar {
@@ -361,7 +360,7 @@ background: #2e3cb6;
 }
 
 
-/*------ BUTTON HOME------*/
+/*------ BOTON HOME------*/
 
 .btn-home {
     margin-top: 15px;
@@ -469,6 +468,9 @@ background: #2e3cb6;
     color: white;
 }
 
+
+
+/*------ APP ------*/
 .app {
     padding: 30px 0;
     display: flex;
@@ -495,6 +497,11 @@ background: #2e3cb6;
 .app-img img {
     width: 450px;
 }
+
+
+
+
+/*------ FOOTER ------*/
 
 .footer {
     background-color: #53a9d1;
